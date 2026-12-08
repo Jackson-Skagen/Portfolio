@@ -1,28 +1,55 @@
 ---
 layout: project
 title: Automotive A/C Refrigerant Conversion
-description: Compared R-134a and R-1234yf at the same cooling capacity to estimate the impact on compressor sizing and power.
-technologies: [Thermodynamics, Refrigeration, Engineering analysis]
-image: /assets/images/refrigeration.svg
-imagealt: Schematic of a four-component vapor-compression refrigeration cycle.
-featured: true
+description: MAE 2210 thermodynamics case study comparing R-134a and R-1234yf at the same cooling capacity.
+technologies: [MAE 2210, Thermodynamics]
 ---
 
-## Design question
+## Objective
 
-Can an automotive air-conditioning system switch from R-134a to R-1234yf while still delivering 6.50 kW of cooling? This MAE 2210 study held the evaporator and condenser saturation temperatures at 5 °C and 50 °C so that the effects of the refrigerant change could be compared directly.
+Compare R-1234yf with R-134a at the same 6.50 kW of cooling, with the evaporator at 5 °C and the condenser at 50 °C.
 
-## Method
+## R-1234yf state data
 
-Built a state table from the refrigerant property data, checked the phases at the compressor and expansion-valve states, and applied the specified 75% compressor isentropic efficiency. Steady-flow energy balances gave the refrigerant mass flow, compressor power, and cooling coefficient of performance (COP).
+| State | Location | Pressure (bar abs) | Enthalpy (kJ/kg) |
+| --- | --- | ---: | ---: |
+| 1 | Compressor inlet | 3.73 | 366.52 |
+| 2s | Isentropic discharge reference | 13.02 | 388.56 |
+| 2 | Actual compressor discharge | 13.02 | 395.91 |
+| 3 | Condenser outlet | 13.02 | 269.85 |
+| 4 | Expansion valve outlet | 3.73 | 269.85 |
 
-## Results
+At state 1, the specific volume was 0.0482 m³/kg and the specific entropy was 1.5987 kJ/(kg·K). At state 4, the calculated vapor quality was approximately 0.396.
 
-| Metric | R-134a baseline | R-1234yf estimate |
+## Selected calculations
+
+- **Refrigeration effect:** 366.52 − 269.85 = 96.67 kJ/kg.
+- **Refrigerant mass flow:** 6.50 kW ÷ 96.67 kJ/kg ≈ 0.067 kg/s.
+- **Compressor power:** 0.067 kg/s × (395.91 − 366.52) kJ/kg ≈ 1.969 kW.
+- **Cooling COP:** 6.50 kW ÷ 1.969 kW ≈ 3.30.
+
+## Performance comparison
+
+| Quantity | R-134a | R-1234yf |
 | --- | ---: | ---: |
-| Cooling capacity | 6.50 kW | 6.50 kW |
-| Refrigerant mass flow | 0.0503 kg/s | 0.067 kg/s |
-| Compressor power | 1.79 kW | 1.97 kW |
+| Cooling capacity (kW) | 6.50 | 6.50 |
+| Evaporator pressure (bar abs) | 3.626 | 3.73 |
+| Condenser pressure (bar abs) | 13.189 | 13.02 |
+| Compressor pressure ratio | 3.64 | 3.491 |
+| Refrigeration effect (kJ/kg) | 129.20 | 96.67 |
+| Refrigerant mass flow (kg/s) | 0.05031 | 0.067 |
+| Compressor power (kW) | 1.79 | 1.969 |
 | Cooling COP | 3.63 | 3.30 |
+| Condenser heat rejection (kW) | 8.29 | 8.469 |
+| Compressor inlet volume flow (m³/s) | 0.00283 | 0.0032 |
 
-At the same cooling capacity, the model predicts about one-third more refrigerant mass flow and about 10% more compressor power. The compressor displacement depends on inlet **volumetric** flow, not mass flow alone. The change in mass flow and operating pressures also means the expansion valve would need to be checked for the new operating point. This was a cycle analysis, not a hardware validation.
+<details class="written-work">
+  <summary>View my handwritten comparison table</summary>
+  <img src="{{ '/assets/images/handwritten-performance-comparison.webp' | relative_url }}" alt="Handwritten R-134a and R-1234yf performance comparison from my submitted work." loading="lazy">
+</details>
+
+## What changes in the system?
+
+At the same evaporator temperature, R-1234yf absorbs less heat per kilogram. It therefore needs about 33% more mass flow for the same cooling capacity. Its lower specific volume limits the increase in compressor inlet volume flow to about 13%. Compressor power rises and cooling COP falls from 3.63 to 3.30.
+
+The expansion valve has to pass a higher mass flow across a smaller pressure drop. It may need a different opening size to meet that operating point.

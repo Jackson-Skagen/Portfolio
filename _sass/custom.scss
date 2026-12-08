@@ -503,3 +503,12 @@ main {
     animation: none !important;
   }
 }
+
+.course-home > .card-meta { margin-bottom: $s-3; }
+.course-home > h1 { margin-bottom: $s-2; }
+.course-author { color: $muted; margin: $s-4 0; }
+.course-home .hero-links { margin-top: $s-4; }
+
+.written-work { margin: $s-4 0; }
+.written-work summary { color: $accent; cursor: pointer; }
+.written-work img { margin-top: $s-2; border: 1px solid $line; border-radius: 4px; }

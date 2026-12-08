@@ -9,9 +9,7 @@
   <meta name="description" content="{{ page.description | default: site.description }}">
   <meta property="og:title" content="{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title }}{% endif %}">
   <meta property="og:description" content="{{ page.description | default: site.description }}">
-  <meta property="og:image" content="{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ '/assets/images/profile-mark.svg' | absolute_url }}{% endif %}">
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="{{ '/assets/images/profile-mark.svg' | relative_url }}">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,8 +25,8 @@
       <a class="navbar-brand" href="{{ "/" | relative_url }}">{{ site.title }}</a>
       <ul class="navbar-nav">
         <li><a class="nav-link{% if page.url == '/' %} active{% endif %}" {% if page.url == '/' %}aria-current="page"{% endif %} href="{{ "/" | relative_url }}">Home</a></li>
-        <li><a class="nav-link{% if page.url == '/projects/' %} active{% endif %}" {% if page.url == '/projects/' %}aria-current="page"{% endif %} href="{{ "/projects/" | relative_url }}">Projects</a></li>
-        <li><a class="nav-link{% if page.url == '/cv/' %} active{% endif %}" {% if page.url == '/cv/' %}aria-current="page"{% endif %} href="{{ "/cv/" | relative_url }}">CV</a></li>
+        {% assign case_study = site.projects | first %}
+        <li><a class="nav-link{% if page.url == case_study.url %} active{% endif %}" {% if page.url == case_study.url %}aria-current="page"{% endif %} href="{{ case_study.url | relative_url }}">Case study</a></li>
       </ul>
     </nav>
   </header>
