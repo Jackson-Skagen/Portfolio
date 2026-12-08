@@ -509,6 +509,8 @@ main {
 .course-author { color: $muted; margin: $s-4 0; }
 .course-home .hero-links { margin-top: $s-4; }
 
-.written-work { margin: $s-4 0; }
+.written-work { margin: $s-4 0; scroll-margin-top: 5rem; }
 .written-work summary { color: $accent; cursor: pointer; }
-.written-work img { margin-top: $s-2; border: 1px solid $line; border-radius: 4px; }
+.written-work figure { margin: $s-4 0; }
+.written-work figcaption { color: $muted; font-size: .9375rem; }
+.written-work img { display: block; margin-top: $s-2; border: 1px solid $line; border-radius: 4px; box-sizing: border-box; }
