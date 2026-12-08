@@ -3,58 +3,22 @@ layout: cv
 title: CV
 permalink: /cv/
 ---
+
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
-
-
----
-
-## Objective
-One or two sentences: what you are studying, and what you are looking for next.
-
----
+[Download the résumé (PDF)]({{ "/assets/CV.pdf" | relative_url }})
 
 ## Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
 
----
+**Cornell University**, B.S. in Mechanical Engineering, expected December 2028.
 
-## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+## Engineering experience
 
----
+- **Cornell Electric Vehicles, Chassis Subteam Lead:** Lead a seven-member team working across chassis structures, aerodynamics, suspension interfaces, and manufacturing. Develop vehicle surfaces in Alias and use simulation and physical testing to guide design decisions.
+- **Cornell Machine Shop, Shop Supervisor:** Train students on safe setup and operation of mills and lathes, including workholding, tooling, and drawing interpretation.
+- **Denali Woodworks, Manufacturing Engineering Intern:** Developed CNC router toolpaths and improved a machining sequence to remove a manual finishing step.
+- **Saint Thomas Academy Experimental Vehicle Team, Design Lead:** Led vehicle design and fabrication for Shell Eco-marathon Americas.
 
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+## Technical skills
 
----
-
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
-
----
-
-## Extracurricular Activities
-- Member of a club or project team  
-
----
-
-## References
-Available upon request.
-
+Autodesk Alias, Inventor, SolidWorks, Fusion CAM, ANSYS Mechanical, ACP and Fluent, Python, MATLAB, carbon-fiber manufacturing and testing, CNC machining, manual milling and turning.
