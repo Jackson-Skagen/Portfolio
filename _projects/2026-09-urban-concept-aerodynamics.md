@@ -17,4 +17,4 @@ Built curvature-continuous Class-A surfaces in Autodesk Alias. Developed six aer
 
 ## Outcome
 
-The final simulated drag coefficient dropped from 0.176 to 0.114, a 35.2% reduction relative to the previous design. This is a CFD comparison rather than a measured on-track efficiency gain.
+The final simulated drag coefficient dropped from 0.176 to 0.134, a 23.9% reduction relative to the previous design. This is a CFD comparison rather than a measured on-track efficiency gain.
