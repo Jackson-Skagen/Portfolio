@@ -15,11 +15,9 @@ layout: default
 
   {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
 
-  <img class="project-hero" src="{{ page.image | relative_url }}" alt="{{ page.imagealt }}">
-
   {{ content }}
 
-  <a href="{{ "/projects/" | relative_url }}" class="back-link">
-    <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects
+  <a href="{{ "/" | relative_url }}" class="back-link">
+    <span aria-hidden="true">←</span> Back to MAE 2210
   </a>
 </article>

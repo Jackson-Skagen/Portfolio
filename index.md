@@ -3,8 +3,4 @@ layout: home
 title: Home
 ---
 
-## About me
-
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+This course project compares two refrigerants at the same 6.50 kW of cooling. It looks at how the change affects refrigerant flow, compressor power, cooling efficiency, and the expansion valve.
