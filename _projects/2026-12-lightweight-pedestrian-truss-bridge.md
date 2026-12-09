@@ -76,9 +76,3 @@ The thin tube walls and zero nominal deflection margin are limitations of the an
     <img src="{{ '/assets/images/truss-bridge/work-5.webp' | relative_url }}" alt="Handwritten page 5: Final dimensions, mass, and factors of safety." width="1818" height="2350" loading="lazy" decoding="async">
   </figure>
 </details>
-
-## AI disclosure
-
-ChatGPT assisted during problem solving with explanations of Euler buckling, unit-load deflection, and minimum section sizing. Example prompts included “Does adding the weight make buckling worse?” and “Show full work for the version finding minimum thickness.” The work progressed from initial compression sizing to the self-weight update and minimum tension-rod area shown in the handwritten pages.
-
-For this website, the request was “Can you add this based on the attached instructions to another page on my github”. ChatGPT organized the five-page calculation record, redrew its geometry, formatted the results, and published this page. The write-up was checked against the handwritten dimensions and force table. A separate linear truss stiffness calculation using the listed joints, sections, and lumped self-weight reproduced the final forces, reactions, mass, and center deflection to the displayed precision.
