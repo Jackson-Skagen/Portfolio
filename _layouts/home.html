@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign case_study = site.projects | first %}
+{% assign case_study = site.projects | where: "url", "/projects/2026-12-automotive-refrigerant-conversion/" | first %}
 <section class="course-home">
   <p class="card-meta">Cornell University · MAE 2210 Thermodynamics</p>
   <h1>{{ case_study.title }}</h1>
@@ -9,4 +9,5 @@ layout: default
   <p class="course-author">{{ site.name }} · Fall 2026</p>
   {{ content }}
   <p class="hero-links"><a href="{{ case_study.url | relative_url }}">Read the case study</a></p>
+  <p><a href="{{ '/projects/2026-12-lightweight-pedestrian-truss-bridge/' | relative_url }}">ENGRD 2020 Statics: Lightweight Pedestrian Truss Bridge</a></p>
 </section>

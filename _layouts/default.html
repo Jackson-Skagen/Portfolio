@@ -25,8 +25,8 @@
       <a class="navbar-brand" href="{{ "/" | relative_url }}">{{ site.title }}</a>
       <ul class="navbar-nav">
         <li><a class="nav-link{% if page.url == '/' %} active{% endif %}" {% if page.url == '/' %}aria-current="page"{% endif %} href="{{ "/" | relative_url }}">Home</a></li>
-        {% assign case_study = site.projects | first %}
-        <li><a class="nav-link{% if page.url == case_study.url %} active{% endif %}" {% if page.url == case_study.url %}aria-current="page"{% endif %} href="{{ case_study.url | relative_url }}">Case study</a></li>
+        <li><a class="nav-link{% if page.url == '/projects/2026-12-automotive-refrigerant-conversion/' %} active{% endif %}" {% if page.url == '/projects/2026-12-automotive-refrigerant-conversion/' %}aria-current="page"{% endif %} href="{{ '/projects/2026-12-automotive-refrigerant-conversion/' | relative_url }}">Thermodynamics</a></li>
+        <li><a class="nav-link{% if page.url == '/projects/2026-12-lightweight-pedestrian-truss-bridge/' %} active{% endif %}" {% if page.url == '/projects/2026-12-lightweight-pedestrian-truss-bridge/' %}aria-current="page"{% endif %} href="{{ '/projects/2026-12-lightweight-pedestrian-truss-bridge/' | relative_url }}">Statics</a></li>
       </ul>
     </nav>
   </header>

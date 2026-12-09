@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="407" viewBox="0 0 800 407" role="img" aria-labelledby="title desc">
+ <title id="title">Dimensioned elevation of one longitudinal truss</title><desc id="desc">A and B are 12 meters apart with C at midspan. D and F are 1 meter above the deck and 1.5 meters from the nearest support. E is 2.5 meters above C. Blue lines mark tension and ochre lines mark compression.</desc>
+ <defs>
+  <marker id="tip" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M8 4 0 0 0 8z" fill="#526173"/></marker>
+ </defs>
+ <rect width="800" height="407" rx="16" fill="#f9fbfc"/>
+ <g fill="#1b2b3a" font-family="system-ui, sans-serif">
+  <text x="27" y="34" font-size="20" font-weight="700">Longitudinal truss · elevation</text>
+  <text x="27" y="58" font-size="14">Two identical trusses, 2.0 m apart across the bridge</text>
+  <g stroke-width="5" stroke-linecap="round" fill="none">
+   <path d="M103 237 175 189 391 117 607 189 679 237" stroke="#a25813"/>
+   <path d="M103 237H679M175 189 391 237 607 189M391 237V117" stroke="#067989"/>
+  </g>
+  <g fill="#1b2b3a">
+   <circle cx="103" cy="237" r="6"/><circle cx="391" cy="237" r="6"/><circle cx="679" cy="237" r="6"/>
+   <circle cx="175" cy="189" r="6"/><circle cx="391" cy="117" r="6"/><circle cx="607" cy="189" r="6"/>
+  </g>
+  <g font-size="17" font-weight="700"><text x="82" y="231">A</text><text x="694" y="231">B</text><text x="384" y="261">C</text><text x="161" y="177">D</text><text x="385" y="104">E</text><text x="612" y="177">F</text></g>
+  <g fill="none" stroke="#526173" stroke-width="1.6">
+   <path d="M103 244 87 266h32zM679 244l-16 22h32z"/><circle cx="670" cy="271" r="4"/><circle cx="688" cy="271" r="4"/>
+   <path d="M81 269h44m532 9h44"/>
+   <path d="M103 278v78m72-159v117m216-50v50m216-117v117m72-34v76M397 117h364m-150 72h106m-33 48h77" stroke="#a7b3bd" stroke-dasharray="3 4"/>
+   <g marker-start="url(#tip)" marker-end="url(#tip)">
+    <path d="M105 308h68"/><path d="M177 308h212"/><path d="M393 308h212"/><path d="M609 308h68"/>
+    <path d="M105 349h572"/><path d="M710 191v44"/><path d="M757 119v116"/>
+   </g>
+  </g>
+  <g font-size="15" text-anchor="middle">
+   <text x="139" y="299">1.5 m</text><text x="283" y="299">4.5 m</text><text x="499" y="299">4.5 m</text><text x="643" y="299">1.5 m</text>
+   <text x="391" y="341" font-weight="700">12.0 m</text>
+   <text x="720" y="219" text-anchor="start">1 m</text><text x="747" y="178" text-anchor="end" transform="rotate(-90 747 178)">2.5 m</text>
+  </g>
+  <g font-size="14"><path d="M29 378h27" stroke="#a25813" stroke-width="4"/><text x="64" y="383">Compression</text><path d="M174 378h27" stroke="#067989" stroke-width="4"/><text x="209" y="383">Tension</text><text x="425" y="383">A: pin support · B: roller support</text></g>
+ </g>
+</svg>
