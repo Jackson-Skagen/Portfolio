@@ -20,8 +20,8 @@ The mass is for the modeled truss members only, not the deck, connections, or tr
 ## Truss geometry and loading
 
 <figure>
-  <a href="{{ '/assets/images/truss-bridge/truss-elevation.svg' | relative_url }}"><img src="{{ '/assets/images/truss-bridge/truss-elevation.svg' | relative_url }}" alt="Dimensioned truss elevation: 12 m span, 2.5 m peak height, pin at A and roller at B, with compression and tension members distinguished." width="800" height="407"></a>
-  <figcaption>Final elevation redrawn from the handwritten geometry. Select the drawing to open it full size.</figcaption>
+  <a href="{{ '/assets/images/truss-bridge/hand-drawn-elevation.webp' | relative_url }}" aria-label="Open the hand-drawn truss elevation full size"><img src="{{ '/assets/images/truss-bridge/hand-drawn-elevation.webp' | relative_url }}" alt="Hand-drawn truss elevation showing a 12 m span, a 2.5 m peak height, a pin at A, and a roller at B." width="1570" height="1025"></a>
+  <figcaption>Hand-drawn truss elevation. Diagonal members CD and CF are shown in the free-body diagram on page 1 of the handwritten work below.</figcaption>
 </figure>
 
 The 30 kN pedestrian load is split equally between the two trusses. On one truss, the equivalent joint loads are 3.75 kN at A, 7.50 kN at C, and 3.75 kN at B. Each member's self-weight was modeled as two equal vertical loads, one at each end. Whole-truss equilibrium gives equal vertical reactions: **7.500 kN** per support before self-weight and **7.579 kN** after. The horizontal reaction is zero.
