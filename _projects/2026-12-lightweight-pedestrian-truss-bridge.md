@@ -7,7 +7,7 @@ technologies: [ENGRD 2020, Statics]
 
 ## Design objective
 
-Use as little material as possible while supporting the specified pedestrian load. The concept uses two identical, planar, pin-jointed trusses across a 2.0 m bridge width. Each truss has a 12.0 m span, a 2.5 m peak height, a pin at A, and a roller at B. The design limits are a minimum factor of safety of **2.0** and a maximum vertical deflection of **25 mm**.
+Use as little material as possible while supporting the specified pedestrian load. The concept uses two identical, planar, pin-jointed trusses across a 2.0 m bridge width. Each truss has a 12.0 m span, a 2.5 m peak height, a pin at A, a roller at B, and the diagonals connecting D and F to C. The design limits are a minimum factor of safety of **2.0** and a maximum vertical deflection of **25 mm**.
 
 | Final result | Value |
 | --- | ---: |
@@ -20,8 +20,8 @@ The mass is for the modeled truss members only, not the deck, connections, or tr
 ## Truss geometry and loading
 
 <figure>
-  <a href="{{ '/assets/images/truss-bridge/hand-drawn-elevation.webp' | relative_url }}" aria-label="Open the hand-drawn truss elevation full size"><img src="{{ '/assets/images/truss-bridge/hand-drawn-elevation.webp' | relative_url }}" alt="Hand-drawn truss elevation showing a 12 m span, a 2.5 m peak height, a pin at A, and a roller at B." width="1570" height="1025"></a>
-  <figcaption>Hand-drawn truss elevation. Diagonal members CD and CF are shown in the free-body diagram on page 1 of the handwritten work below.</figcaption>
+  <a href="{{ '/assets/images/truss-bridge/final-hand-drawn-elevation.webp' | relative_url }}" aria-label="Open the hand-drawn truss elevation full size"><img src="{{ '/assets/images/truss-bridge/final-hand-drawn-elevation.webp' | relative_url }}" alt="Hand-drawn truss elevation showing a 12 m span, a 2.5 m peak height, a pin at A, and a roller at B." width="1570" height="1025"></a>
+  <figcaption>Final hand-drawn truss elevation. Select the drawing to open it full size.</figcaption>
 </figure>
 
 The 30 kN pedestrian load is split equally between the two trusses. On one truss, the equivalent joint loads are 3.75 kN at A, 7.50 kN at C, and 3.75 kN at B. Each member's self-weight was modeled as two equal vertical loads, one at each end. Whole-truss equilibrium gives equal vertical reactions: **7.500 kN** per support before self-weight and **7.579 kN** after. The horizontal reaction is zero.
