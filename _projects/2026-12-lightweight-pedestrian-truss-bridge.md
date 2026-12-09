@@ -42,7 +42,7 @@ Member forces were obtained by enforcing horizontal and vertical equilibrium at 
 
 </div>
 
-C = compression; T = tension. The yielding check uses axial stress |F|/A. The compression members also use the pin-ended Euler load, P<sub>cr</sub> = π²EI/L², divided by the compressive force. Buckling, rather than yielding, governs the compression sections.
+C = compression; T = tension. The yielding check uses the axial force magnitude divided by area. The compression members also use the pin-ended Euler load, P<sub>cr</sub> = π²EI/L², divided by the compressive force. Buckling, rather than yielding, governs the compression sections.
 
 ## Deflection, mass, and design iterations
 
